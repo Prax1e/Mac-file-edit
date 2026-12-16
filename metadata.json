@@ -1,0 +1,6 @@
+{
+  "name": "Orbit Converter",
+  "description": "Offline Mac-style file converter with menu bar access and Option-drag radial conversion wheel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
